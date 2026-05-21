@@ -6,7 +6,6 @@ import {
   deleteUsuario,
 } from '../services/usuarios.service';
 
-// Importaciones corregidas apuntando a tu subcarpeta 'Usuarios'
 import UsuarioList from '../components/Usuarios/UsuarioList';
 import UsuarioForm from '../components/Usuarios/UsuarioForm';
 

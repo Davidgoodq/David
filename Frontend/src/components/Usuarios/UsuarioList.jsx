@@ -1,4 +1,4 @@
-import UsuarioItem from './UsuarioItem'; // Recuerda crear este componente hijo
+import UsuarioItem from './UsuarioItem'; 
 
 export default function UsuarioList({ usuarios, onEdit, onDelete }) {
   if (!usuarios.length) {

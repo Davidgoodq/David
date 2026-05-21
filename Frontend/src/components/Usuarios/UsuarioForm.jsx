@@ -44,7 +44,7 @@ export default function UsuarioForm({ usuario, onSave, onCancel }) {
   const handleSubmit = (e) => {
     e.preventDefault();
     
-    // Validar campos obligatorios
+
     if (!form.nombre.trim() || !form.apellido.trim() || !form.email.trim()) {
       setError('Nombre, apellido y correo electrónico son obligatorios');
       return;

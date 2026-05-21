@@ -6,7 +6,7 @@ function App() {
   return (
     <Router>
       <div>
-        {/* Barra de navegación limpia con estilos inline para evitar errores de referencia */}
+
         <nav style={{
           display: 'flex',
           gap: '20px',
@@ -24,7 +24,6 @@ function App() {
         </nav>
 
         <Routes>
-          {/* Rutas de la aplicación */}
           <Route path="/" element={<ProductosPage />} />
           <Route path="/productos" element={<ProductosPage />} />
           <Route path="/usuarios" element={<UsuariosPage />} />
