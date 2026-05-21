@@ -9,4 +9,7 @@ app.use(cors({
 const productosRouter = require('./routes/productos.routes');
 app.use('/api/productos', productosRouter);
 
+const usuariosRouter = require('./routes/usuarios.routes');
+app.use('/api/usuarios', usuariosRouter);
+
 module.exports = app;

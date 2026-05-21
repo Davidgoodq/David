@@ -5,8 +5,8 @@ import {
   updateProducto,
   deleteProducto,
 } from '../services/productos.service';
-import ProductoList from '../components/ProductoList';
-import ProductoForm from '../components/ProductoForm';
+import ProductoList from '../components/Productos/ProductoList';
+import ProductoForm from '../components/Productos/ProductoForm';
 
 export default function ProductosPage() {
   const [productos, setProductos] = useState([]);
