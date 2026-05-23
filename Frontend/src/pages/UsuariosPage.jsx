@@ -16,7 +16,6 @@ export default function UsuariosPage() {
   const [editingUsuario, setEditingUsuario] = useState(null);
   const [showForm, setShowForm] = useState(false);
 
-  // Cargar usuarios desde el backend
   const fetchUsuarios = useCallback(async () => {
     setLoading(true);
     setError(null);
@@ -35,7 +34,7 @@ export default function UsuariosPage() {
     fetchUsuarios();
   }, [fetchUsuarios]);
 
-  // Crear o actualizar un usuario
+
   const handleSave = async (formData) => {
     try {
       if (editingUsuario) {
@@ -58,7 +57,7 @@ export default function UsuariosPage() {
     setShowForm(true);
   };
 
-  // Eliminar un usuario de la base de datos
+
   const handleDelete = async (id_usuario) => {
     if (window.confirm('¿Estás seguro de que deseas eliminar este usuario?')) {
       try {
@@ -71,7 +70,7 @@ export default function UsuariosPage() {
     }
   };
 
-  // Cancelar la acción del formulario
+
   const handleCancel = () => {
     setEditingUsuario(null);
     setShowForm(false);
@@ -109,7 +108,7 @@ export default function UsuariosPage() {
   );
 }
 
-// Estilos limpios y consistentes con el diseño de tu app
+
 const styles = {
   container: {
     maxWidth: '800px',
